@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WanderWorld | Travel & Tours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+
+        nav {
+            background: #003049;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            color: #fcbf49;
+            margin: 0;
+        }
+
+        nav a {
+            color: #fff;
+            margin-left: 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #fcbf49;
+        }
+
+        header {
+            background: url("travel.jpg") center/cover no-repeat;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        header h2 {
+            font-size: 44px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 18px;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 28px;
+            background: #fcbf49;
+            color: #003049;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h3 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #003049;
+        }
+
+        .destinations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card h4 {
+            margin: 15px 0 10px;
+            color: #d62828;
+        }
+
+        .card p {
+            padding: 0 15px 20px;
+            font-size: 14px;
+        }
+
+        footer {
+            background: #003049;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h1>WanderWorld</h1>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header id="home">
+    <h2>Explore the World With Us</h2>
+    <p>
+        Discover breathtaking destinations, unforgettable experiences,
+        and customized travel packages.
+    </p>
+    <a href="#destinations" class="btn">View Packages</a>
+</header>
+
+<section id="destinations">
+    <h3>Popular Destinations</h3>
+    <div class="destinations">
+        <div class="card">
+            <img src="paris.jpg" alt="Paris">
+            <h4>Paris</h4>
+            <p>Experience romance, culture, and iconic landmarks.</p>
+        </div>
+        <div class="card">
+            <img src="bali.jpg" alt="Bali">
+            <h4>Bali</h4>
+            <p>Relax on tropical beaches and explore nature.</p>
+        </div>
+        <div class="card">
+            <img src="dubai.jpg" alt="Dubai">
+            <h4>Dubai</h4>
+            <p>Luxury, adventure, and world-class attractions.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h3>Why Travel With Us</h3>
+    <p style="text-align:center; max-width:750px; margin:auto;">
+        WanderWorld is a trusted travel agency offering affordable and
+        personalized travel solutions. We ensure comfort, safety,
+        and unforgettable memories.
+    </p>
+</section>
+
+<section id="contact">
+    <h3>Contact Us</h3>
+    <p style="text-align:center;">
+        📍 London, UK<br>
+        📧 info@wanderworld.com<br>
+        📞 +44 20 1234 5678
+    </p>
+</section>
+
+<footer>
+    <p>&copy; 2026 WanderWorld Travel Agency</p>
+    <p>Adventure • Comfort • Memories</p>
+</footer>
+
+</body>
+</html>
